@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>The Observer Effect</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+    <div id="app">
+        <div id="ui-overlay">
+            <h1>THE OBSERVER EFFECT</h1>
+            <div id="crosshair"></div>
+            <div id="focus-hud">
+                <div id="focus-label">FOCUS</div>
+                <div id="focus-bar-container">
+                    <div id="focus-bar"></div>
+                </div>
+            </div>
+            <div id="instructions">
+                LOOK TO STABILIZE. BLINK TO SHIFT.<br>
+                [WASD] MOVE | [MOUSE] LOOK | [CLICK] START
+            </div>
+        </div>
+        <canvas id="game-canvas"></canvas>
+    </div>
+    <script type="module" src="/main.js"></script>
+</body>
+
+</html>
